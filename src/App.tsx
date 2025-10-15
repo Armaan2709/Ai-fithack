@@ -10,7 +10,6 @@ import "@/utils/feedbackUtils"; // Import feedback utilities for development
 
 const Index = lazy(() => import("./pages/Index"));
 const Auth = lazy(() => import("./pages/Auth"));
-const Dashboard = lazy(() => import("./pages/Dashboard"));
 const Workout = lazy(() => import("./pages/Workout"));
 const PoseMatch = lazy(() => import("./pages/PoseMatch"));
 const ExerciseFormAccuracy = lazy(() => import("./pages/ExerciseFormAccuracy"));
@@ -41,7 +40,6 @@ const App = () => (
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/auth" element={<Auth />} />
-            <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/workout/:exerciseId" element={<Workout />} />
             <Route path="/workout/exercises" element={<ExerciseFormAccuracy />} />
             <Route path="/workout/exercises/:exercise" element={<ExerciseFormAccuracy />} />

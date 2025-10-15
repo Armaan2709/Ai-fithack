@@ -451,7 +451,7 @@ const Workout = () => {
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
           <p className="mb-4">Failed to load pose model.</p>
-          <Button onClick={() => navigate("/dashboard")} variant="outline">Go back</Button>
+          <Button onClick={() => navigate("/")} variant="outline">Go back</Button>
         </div>
       </div>
     );
@@ -462,7 +462,7 @@ const Workout = () => {
       {/* Header */}
       <header className="border-b border-border bg-card/50 backdrop-blur-lg">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-          <Button onClick={() => navigate("/dashboard")} variant="ghost" size="sm" className="gap-2">
+          <Button onClick={() => navigate("/")} variant="ghost" size="sm" className="gap-2">
             <ArrowLeft className="w-4 h-4" />
             Back
           </Button>

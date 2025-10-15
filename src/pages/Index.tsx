@@ -269,7 +269,7 @@ const Index = () => {
               Join thousands of users perfecting their form and reaching their goals with AI-powered coaching
             </p>
             <Button
-              onClick={() => navigate("/dashboard")}
+              onClick={() => navigate("/pose-match")}
               size="lg"
               className="bg-gradient-to-r from-primary to-secondary text-primary-foreground hover:opacity-90 text-lg px-12 py-6"
             >

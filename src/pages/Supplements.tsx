@@ -181,7 +181,7 @@ const Supplements = () => {
               </h1>
               <nav className="hidden md:flex gap-6">
                 <button 
-                  onClick={() => navigate("/dashboard")}
+                  onClick={() => navigate("/")}
                   className="text-sm font-medium hover:text-primary transition-colors"
                 >
                   Dashboard
