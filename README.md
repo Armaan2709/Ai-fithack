@@ -34,5 +34,5 @@ AI-powered fitness guide application with real-time pose detection, personalized
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/anshikas09/Ai-fit-hack.git
+   https://github.com/Armaan2709/Ai-fithack.git
    cd ai-fit-Hack
